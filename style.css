@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f2f5f9; --card: #fff; --text: #14202e; --muted: #56667a; --gray: #6a7685; --line: #d9e0e8; --brand: #0b3d6b; --accent: #1668b8; --accent-text: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0d1218; --card: #172029; --text: #eef3f8; --muted: #a0aebd; --gray: #8391a0; --line: #2a3745; --accent: #6bb4f5; --accent-text: #04121f; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+.wide { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+header { background: var(--brand); color: #fff; padding: 20px 0 24px; }
+header :focus-visible { outline-color: #fff; }
+header .home { color: #cfe3f6; font-size: 15px; display: inline-block; padding: 4px 0; }
+header .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 4px 0 0; text-wrap: balance; }
+.channel { display: inline-block; background: #fff; color: #0b3d6b; font-weight: 600; text-decoration: none; padding: 11px 20px; border-radius: 8px; }
+.channel:hover { background: #dcebf9; }
+
+.about-times { color: var(--muted); margin: 20px 0 12px; font-size: 15px; }
+.about-times p { margin: 0; }
+.message { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 40px 20px; margin: 0; text-align: center; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+th { text-align: left; font-size: 14px; font-weight: 600; color: var(--muted); padding: 12px 14px; white-space: nowrap; }
+td { padding: 13px 14px; border-top: 1px solid var(--line); vertical-align: baseline; }
+.number { width: 1%; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.status, .when { width: 1%; white-space: nowrap; }
+.when { font-variant-numeric: tabular-nums; }
+.title { font-weight: 600; overflow-wrap: anywhere; }
+.waiting .title { color: var(--gray); font-weight: 400; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; background: var(--dot, #8a939f); }
+/* The same colors as in the app. */
+.editing { --dot: #e08a1e; } .ready-to-upload { --dot: #c9b01a; } .uploaded { --dot: #8b5cf6; } .scheduled { --dot: #3b82f6; } .public { --dot: #22a35a; }
+
+footer { padding: 28px 0 40px; color: var(--muted); }
+footer .wide { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+footer .channel { background: var(--accent); color: var(--accent-text); }
+footer .channel:hover { filter: brightness(1.1); }
+.plain { background: none; border: 1px solid var(--line); border-radius: 8px; color: inherit; font: inherit; padding: 10px 18px; cursor: pointer; }
+.plain:hover { border-color: var(--accent); }
+dialog { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 24px 28px; min-width: min(320px, 90vw); }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
+dialog h2 { font-size: 20px; margin: 0 0 4px; }
+dialog p { margin: 0 0 6px; }
+dialog form { margin-top: 18px; }
+
+@media (max-width: 700px) {
+  h1 { font-size: 25px; }
+  .wide { padding: 0 14px; }
+  table, tbody { display: block; }
+  table { background: none; border: 0; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+  td { display: block; border: 0; padding: 0; }
+  td.number, td.status, td.when { width: auto; }
+  td.number { text-align: left; }
+  td.number::before { content: "#"; }
+  td.title, td.when { grid-column: 1 / -1; }
+  td.when { color: var(--muted); font-size: 15px; white-space: normal; }
+}

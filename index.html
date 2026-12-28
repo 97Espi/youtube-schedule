@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>97Espi YouTube Video Schedule</title>
+<meta name="description" content="Which 97Espi videos are public on YouTube, and when the next ones come out.">
+<meta name="theme-color" content="#0b3d6b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="wide">
+    <a class="home" href="https://97espi.github.io/">97Espi home</a>
+    <div class="bar">
+      <h1>YouTube Video Schedule</h1>
+      <a class="channel" href="https://www.youtube.com/@97espi">Visit my YouTube channel</a>
+    </div>
+  </div>
+</header>
+<main class="wide">
+  <div class="about-times"><p id="zone"></p><p id="updated"></p></div>
+  <p class="message" id="message" role="status">Loading the schedule…</p>
+  <noscript><p class="message">This list needs JavaScript. You can find all public videos on my YouTube channel.</p></noscript>
+  <table id="list" role="table" aria-label="Videos" hidden>
+    <thead role="rowgroup"><tr role="row">
+      <th role="columnheader" class="number">#</th><th role="columnheader">Status</th><th role="columnheader">Public Video Title</th><th role="columnheader">Publish Date and Time</th>
+    </tr></thead>
+    <tbody role="rowgroup" id="rows"></tbody>
+  </table>
+</main>
+<footer>
+  <div class="wide">
+    <a class="channel" href="https://www.youtube.com/@97espi">youtube.com/@97espi</a>
+    <button class="plain" id="about-open" type="button">About</button>
+  </div>
+</footer>
+<dialog id="about" aria-labelledby="about-name">
+  <h2 id="about-name">YouTube Video Schedule</h2>
+  <p>Version 1.0.0</p>
+  <p>Created by 97Espi</p>
+  <form method="dialog"><button class="plain">Close</button></form>
+</dialog>
+</body>
+</html>
