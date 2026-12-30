@@ -21,6 +21,38 @@ function cell(name, ...content) {
   return td;
 }
 
+function element(name, className, ...content) {
+  const e = document.createElement(name);
+  if (className) e.className = className;
+  e.append(...content); // text, never HTML
+  return e;
+}
+
+// "Andrei as APG915 | AirAsia Philippines A320 | @Andreisroadtrip", without what is empty.
+function person(p) {
+  const parts = [[element('b', '', p.name), p.callsign ? ` as ${p.callsign}` : '']];
+  if (p.aircraft) parts.push([p.aircraft]);
+  if (p.channel?.startsWith('@')) {
+    const link = element('a', '', p.channel);
+    link.href = `https://www.youtube.com/@${encodeURIComponent(p.channel.slice(1))}`;
+    parts.push([link]);
+  }
+  return element('li', '', ...parts.flatMap((part, i) => i ? [' | ', ...part] : part));
+}
+
+// The names in one line; a click shows the pilots and the controllers of each leg.
+function people(legs) {
+  const names = [...new Set(legs.flatMap(l => l.people.map(p => p.name)))];
+  const together = names.length > 1 ? `${names.slice(0, -1).join(', ')} & ${names.at(-1)}` : names[0];
+  const details = element('details', 'people', element('summary', '', `With ${together}`));
+  for (const leg of legs) {
+    if (leg.leg) details.append(element('p', 'leg', `Leg ${leg.leg}`));
+    for (const [heading, group] of [['Flying with', leg.people.filter(p => !p.atc)], ['ATC', leg.people.filter(p => p.atc)]])
+      if (group.length) details.append(element('p', 'group', heading), element('ul', '', ...group.map(person)));
+  }
+  return details;
+}
+
 function row(video) {
   const moment = new Date(video.publishAt);
   // Between two updates of the list, YouTube makes a scheduled video public by itself.
@@ -40,7 +72,7 @@ function row(video) {
   const when = document.createElement('time');
   when.dateTime = video.publishAt;
   when.textContent = show(moment);
-  tr.append(cell('number', video.number), cell('status', dot, status), cell('title', title), cell('when', when));
+  tr.append(cell('number', video.number), cell('status', dot, status), cell('title', title, ...(video.legs?.length ? [people(video.legs)] : [])), cell('when', when));
   return tr;
 }
 

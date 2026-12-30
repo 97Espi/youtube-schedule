@@ -31,6 +31,14 @@ td { padding: 13px 14px; border-top: 1px solid var(--line); vertical-align: base
 .when { font-variant-numeric: tabular-nums; }
 .title { font-weight: 600; overflow-wrap: anywhere; }
 .waiting .title { color: var(--gray); font-weight: 400; }
+.people { margin-top: 4px; font-size: 15px; font-weight: 400; color: var(--muted); }
+.people summary { width: fit-content; padding: 3px 0; cursor: pointer; }
+.people summary:hover { color: var(--accent); }
+.people p { margin: 6px 0 0; }
+.people .leg { color: var(--text); font-weight: 600; margin-top: 10px; }
+.people ul { margin: 2px 0 0; padding-left: 20px; }
+.people li { padding: 2px 0; }
+.people b { color: var(--text); font-weight: 600; }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; background: var(--dot, #8a939f); }
 /* The same colors as in the app. */
 .editing { --dot: #e08a1e; } .ready-to-upload { --dot: #c9b01a; } .uploaded { --dot: #8b5cf6; } .scheduled { --dot: #3b82f6; } .public { --dot: #22a35a; }
