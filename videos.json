@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T06:21:44Z",
+  "updated": "2026-12-30T07:10:55Z",
   "videos": [
     {
       "number": 1,
@@ -318,7 +318,7 @@
               "aircraft": "Philippine Airlines"
             },
             {
-              "name": "Jan",
+              "name": "John",
               "atc": true,
               "callsign": "RPVM_GND & RPVM_TWR"
             },
@@ -335,7 +335,109 @@
       "number": 13,
       "status": "Editing",
       "title": "Cebu to Hong Kong Part 2 | MSFS 2024 Group Flight",
-      "publishAt": "2027-03-26T12:00:00Z"
+      "publishAt": "2027-03-26T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "GAP916",
+              "aircraft": "A320",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "AL",
+              "callsign": "PAL500",
+              "aircraft": "A333"
+            },
+            {
+              "name": "Ale",
+              "callsign": "CPA221",
+              "aircraft": "B773"
+            },
+            {
+              "name": "Alfonso",
+              "callsign": "CEB552",
+              "aircraft": "A320"
+            },
+            {
+              "name": "Andrei",
+              "callsign": "CEB236",
+              "aircraft": "A321",
+              "channel": "@Andreisroadtrip"
+            },
+            {
+              "name": "Chad",
+              "callsign": "HGB456",
+              "aircraft": "B783",
+              "channel": "@xplaygaming3304"
+            },
+            {
+              "name": "Chalix",
+              "callsign": "CEB8967",
+              "aircraft": "A320"
+            },
+            {
+              "name": "Christian",
+              "callsign": "CPA7799",
+              "aircraft": "B773"
+            },
+            {
+              "name": "Christopher",
+              "callsign": "PAL616",
+              "aircraft": "A320",
+              "channel": "@sendintoffer8888"
+            },
+            {
+              "name": "David",
+              "callsign": "HKE922",
+              "aircraft": "A321"
+            },
+            {
+              "name": "John",
+              "callsign": "CEB311",
+              "aircraft": "A320"
+            },
+            {
+              "name": "Jose",
+              "callsign": "AXY939"
+            },
+            {
+              "name": "Kramm",
+              "callsign": "CEB794",
+              "aircraft": "A20N"
+            },
+            {
+              "name": "Marc",
+              "callsign": "JJA127",
+              "aircraft": "B737"
+            },
+            {
+              "name": "Rhiel",
+              "callsign": "CPA906",
+              "aircraft": "B773"
+            },
+            {
+              "name": "Royce",
+              "callsign": "MNP291"
+            },
+            {
+              "name": "Sean",
+              "callsign": "PAL128"
+            },
+            {
+              "name": "Ralph",
+              "atc": true,
+              "callsign": "RPHI_SE_CTR"
+            },
+            {
+              "name": "Jarek",
+              "atc": true,
+              "callsign": "VHHH_TWR"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 14,
