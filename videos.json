@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T09:07:12Z",
+  "updated": "2026-12-30T09:14:13Z",
   "videos": [
     {
       "number": 1,
@@ -249,7 +249,7 @@
     },
     {
       "number": 9,
-      "status": "Uploaded",
+      "status": "Scheduled",
       "title": "Mactan-Cebu Arrival | MSFS 2024 | Philippine Airlines",
       "publishAt": "2027-02-19T12:00:00Z",
       "legs": [
