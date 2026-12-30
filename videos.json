@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T09:42:36Z",
+  "updated": "2026-12-30T11:14:44Z",
   "videos": [
     {
       "number": 1,
@@ -283,7 +283,7 @@
     },
     {
       "number": 10,
-      "status": "Editing",
+      "status": "Scheduled",
       "title": "Mactan-Cebu Departure | MSFS 2024 | Philippine Airlines",
       "publishAt": "2027-02-26T12:00:00Z",
       "legs": [
@@ -342,7 +342,7 @@
     },
     {
       "number": 12,
-      "status": "Uploaded",
+      "status": "Scheduled",
       "title": "Cebu to Hong Kong Part 1 | MSFS 2024 Group Flight",
       "publishAt": "2027-03-12T12:00:00Z",
       "legs": [
