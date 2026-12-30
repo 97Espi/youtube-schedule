@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T07:10:55Z",
+  "updated": "2026-12-30T07:28:56Z",
   "videos": [
     {
       "number": 1,
@@ -201,7 +201,19 @@
       "number": 8,
       "status": "Uploaded",
       "title": "Manila Departure | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-02-12T12:00:00Z"
+      "publishAt": "2027-02-12T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "GAP4855",
+              "aircraft": "PAL Express",
+              "channel": "@97Espi"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 9,
@@ -320,7 +332,12 @@
             {
               "name": "John",
               "atc": true,
-              "callsign": "RPVM_GND & RPVM_TWR"
+              "callsign": "RPVM_GND"
+            },
+            {
+              "name": "Andrew",
+              "atc": true,
+              "callsign": "RPVM_TWR"
             },
             {
               "name": "Ralph",
