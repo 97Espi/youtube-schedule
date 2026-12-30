@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T09:14:13Z",
+  "updated": "2026-12-30T09:42:36Z",
   "videos": [
     {
       "number": 1,
@@ -283,15 +283,62 @@
     },
     {
       "number": 10,
-      "status": "Uploaded",
+      "status": "Editing",
       "title": "Mactan-Cebu Departure | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-02-26T12:00:00Z"
+      "publishAt": "2027-02-26T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "PAL1862",
+              "aircraft": "Philippine Airlines",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "John",
+              "atc": true,
+              "callsign": "RPVM_GND"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@KillCarrier_Gaming"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 11,
-      "status": "Uploaded",
+      "status": "Scheduled",
       "title": "Manila Arrival | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-03-05T12:00:00Z"
+      "publishAt": "2027-03-05T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "PAL1862",
+              "aircraft": "Philippine Airlines A320",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@KillCarrier_Gaming"
+            },
+            {
+              "name": "Chad",
+              "atc": true,
+              "callsign": "RPLL_APP",
+              "channel": "@xplaygaming3304"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 12,
