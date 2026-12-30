@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T07:28:56Z",
+  "updated": "2026-12-30T09:07:12Z",
   "videos": [
     {
       "number": 1,
@@ -199,7 +199,7 @@
     },
     {
       "number": 8,
-      "status": "Uploaded",
+      "status": "Scheduled",
       "title": "Manila Departure | MSFS 2024 | Philippine Airlines",
       "publishAt": "2027-02-12T12:00:00Z",
       "legs": [
@@ -208,8 +208,40 @@
             {
               "name": "97Espi",
               "callsign": "GAP4855",
-              "aircraft": "PAL Express",
+              "aircraft": "PAL Express A320",
               "channel": "@97Espi"
+            },
+            {
+              "name": "Angelo",
+              "atc": true,
+              "callsign": "RPLL_GND"
+            },
+            {
+              "name": "Royce",
+              "atc": true,
+              "callsign": "RPLL_GND"
+            },
+            {
+              "name": "Rhiel",
+              "atc": true,
+              "callsign": "RPLL_TWR"
+            },
+            {
+              "name": "Chad",
+              "atc": true,
+              "callsign": "RPLL_APP",
+              "channel": "@xplaygaming3304"
+            },
+            {
+              "name": "Ralph",
+              "atc": true,
+              "callsign": "RPLL_TWR"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@KillCarrier_Gaming"
             }
           ]
         }
@@ -219,7 +251,35 @@
       "number": 9,
       "status": "Uploaded",
       "title": "Mactan-Cebu Arrival | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-02-19T12:00:00Z"
+      "publishAt": "2027-02-19T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "GAP4855",
+              "aircraft": "PAL Express",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@KillCarrier_Gaming"
+            },
+            {
+              "name": "Sam",
+              "atc": true,
+              "callsign": "RPVM_TWR"
+            },
+            {
+              "name": "John",
+              "atc": true,
+              "callsign": "RPVM_GND"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 10,
@@ -335,7 +395,7 @@
               "callsign": "RPVM_GND"
             },
             {
-              "name": "Andrew",
+              "name": "Emmanuel",
               "atc": true,
               "callsign": "RPVM_TWR"
             },
