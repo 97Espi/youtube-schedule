@@ -1,18 +1,171 @@
 {
   "format": 1,
-  "updated": "2026-12-28T11:35:30Z",
+  "updated": "2026-12-30T06:21:44Z",
   "videos": [
     {
       "number": 1,
       "status": "Scheduled",
       "title": "[Sneak Peek] Cebu to Hong Kong | MSFS 2024 Group Flight",
-      "publishAt": "2027-01-01T09:00:00Z"
+      "publishAt": "2027-01-01T09:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "GAP916",
+              "aircraft": "A320",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "AL",
+              "callsign": "PAL500",
+              "aircraft": "A333"
+            },
+            {
+              "name": "Ale",
+              "callsign": "CPA221",
+              "aircraft": "B773"
+            },
+            {
+              "name": "Alfonso",
+              "callsign": "CEB552",
+              "aircraft": "A320"
+            },
+            {
+              "name": "Andrei",
+              "callsign": "CEB236",
+              "aircraft": "A321",
+              "channel": "@Andreisroadtrip"
+            },
+            {
+              "name": "Chad",
+              "callsign": "HGB456",
+              "aircraft": "B783",
+              "channel": "@xplaygaming3304"
+            },
+            {
+              "name": "Chalix",
+              "callsign": "CEB8967",
+              "aircraft": "A320"
+            },
+            {
+              "name": "Christian",
+              "callsign": "CPA7799",
+              "aircraft": "B773"
+            },
+            {
+              "name": "Christopher",
+              "callsign": "PAL616",
+              "aircraft": "A320",
+              "channel": "@sendintoffer8888"
+            },
+            {
+              "name": "David",
+              "callsign": "HKE922",
+              "aircraft": "A321"
+            },
+            {
+              "name": "John",
+              "callsign": "CEB311",
+              "aircraft": "A320"
+            },
+            {
+              "name": "Jose",
+              "callsign": "AXY939"
+            },
+            {
+              "name": "Kramm",
+              "callsign": "CEB794",
+              "aircraft": "A20N"
+            },
+            {
+              "name": "Marc",
+              "callsign": "JJA127",
+              "aircraft": "B737"
+            },
+            {
+              "name": "Rhiel",
+              "callsign": "CPA906",
+              "aircraft": "B773"
+            },
+            {
+              "name": "Royce",
+              "callsign": "MNP291"
+            },
+            {
+              "name": "Sean",
+              "callsign": "PAL128"
+            },
+            {
+              "name": "Jan",
+              "atc": true,
+              "callsign": "RPVM_GND & RPVM_TWR"
+            },
+            {
+              "name": "Ralph",
+              "atc": true,
+              "callsign": "RPHI_SE_CTR"
+            },
+            {
+              "name": "Jarek",
+              "atc": true,
+              "callsign": "VHHH_TWR"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 2,
       "status": "Scheduled",
       "title": "MSFS 2024 Group Flight Highlights - Caticlan to Cebu",
-      "publishAt": "2027-01-02T01:00:00Z"
+      "publishAt": "2027-01-02T01:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "CEB133",
+              "aircraft": "Cebu Pacific A320",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "AL",
+              "callsign": "GAP755",
+              "aircraft": "PAL Express B733"
+            },
+            {
+              "name": "Andrei",
+              "callsign": "APG915",
+              "aircraft": "AirAsia Philippines A320",
+              "channel": "@Andreisroadtrip"
+            },
+            {
+              "name": "Chad",
+              "callsign": "GAP2403",
+              "aircraft": "PAL Express A320",
+              "channel": "@xplaygaming3304"
+            },
+            {
+              "name": "Christopher",
+              "callsign": "APG235",
+              "aircraft": "AirAsia Philippines A320",
+              "channel": "@sendintoffer8888"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@KillCarrier_Gaming"
+            },
+            {
+              "name": "Derrick",
+              "callsign": "CEB901",
+              "aircraft": "Cebu Pacific A320"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 3,
@@ -72,7 +225,111 @@
       "number": 12,
       "status": "Uploaded",
       "title": "Cebu to Hong Kong Part 1 | MSFS 2024 Group Flight",
-      "publishAt": "2027-03-12T12:00:00Z"
+      "publishAt": "2027-03-12T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "GAP916",
+              "aircraft": "AirPhil Express",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "AL",
+              "callsign": "PAL500",
+              "aircraft": "Philippine Airlines A333"
+            },
+            {
+              "name": "Ale",
+              "callsign": "CPA221",
+              "aircraft": "Cathay Pacific B773"
+            },
+            {
+              "name": "Alfonso",
+              "callsign": "CEB552",
+              "aircraft": "Cebu Pacific A320"
+            },
+            {
+              "name": "Andrei",
+              "callsign": "CEB236",
+              "aircraft": "Cebu Pacific A321",
+              "channel": "@Andreisroadtrip"
+            },
+            {
+              "name": "Chad",
+              "callsign": "HGB456",
+              "aircraft": "Greater Bay Airlines B783",
+              "channel": "@xplaygaming3304"
+            },
+            {
+              "name": "Chalix",
+              "callsign": "CEB8967",
+              "aircraft": "Cebu Pacific A320"
+            },
+            {
+              "name": "Christian",
+              "callsign": "CPA7799",
+              "aircraft": "Cathay Pacific B773"
+            },
+            {
+              "name": "Christopher",
+              "callsign": "PAL616",
+              "aircraft": "Philippine Airlines A320",
+              "channel": "@sendintoffer8888"
+            },
+            {
+              "name": "David",
+              "callsign": "HKE922",
+              "aircraft": "HK Express A321"
+            },
+            {
+              "name": "John",
+              "callsign": "CEB311",
+              "aircraft": "Cebu Pacific A320"
+            },
+            {
+              "name": "Jose",
+              "callsign": "AXY939",
+              "aircraft": "Air X Charter"
+            },
+            {
+              "name": "Kramm",
+              "callsign": "CEB794",
+              "aircraft": "Cebu Pacific A20N"
+            },
+            {
+              "name": "Marc",
+              "callsign": "JJA127",
+              "aircraft": "Jeju Air B737"
+            },
+            {
+              "name": "Rhiel",
+              "callsign": "CPA906",
+              "aircraft": "Cathay Pacific B773"
+            },
+            {
+              "name": "Royce",
+              "callsign": "MNP291"
+            },
+            {
+              "name": "Sean",
+              "callsign": "PAL128",
+              "aircraft": "Philippine Airlines"
+            },
+            {
+              "name": "Jan",
+              "atc": true,
+              "callsign": "RPVM_GND & RPVM_TWR"
+            },
+            {
+              "name": "Ralph",
+              "atc": true,
+              "callsign": "RPHI_SE_CTR"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 13,
