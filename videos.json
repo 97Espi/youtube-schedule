@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "updated": "2026-12-30T11:14:44Z",
+  "updated": "2027-01-01T08:21:10Z",
   "videos": [
     {
       "number": 1,
-      "status": "Scheduled",
-      "title": "[Sneak Peek] Cebu to Hong Kong | MSFS 2024 Group Flight",
-      "publishAt": "2027-01-01T09:00:00Z",
+      "status": "Public",
+      "title": "[Sneak Peek] Group Flight ng mga Pogi | MSFS 24 Cebu to Hong Kong",
+      "publishAt": "2026-12-31T23:00:00Z",
       "legs": [
         {
           "people": [
@@ -118,7 +118,7 @@
     {
       "number": 2,
       "status": "Scheduled",
-      "title": "MSFS 2024 Group Flight Highlights - Caticlan to Cebu",
+      "title": "MSFS 24 Group Flight Highlights - Caticlan to Cebu",
       "publishAt": "2027-01-02T01:00:00Z",
       "legs": [
         {
@@ -170,38 +170,80 @@
     {
       "number": 3,
       "status": "Scheduled",
-      "title": "Manila Sunrise Departure | MSFS 2024 | Zest Airways A320",
-      "publishAt": "2027-01-08T12:00:00Z"
+      "title": "Manila Sunrise Departure | MSFS 24 | Zest Airways A320",
+      "publishAt": "2027-01-08T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "aircraft": "Zest Airways A320",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@KillCarrier_Gaming"
+            },
+            {
+              "name": "AL"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 4,
-      "status": "Scheduled",
-      "title": "Bohol–Panglao Takeoff | MSFS 2024 | SEAir A320",
-      "publishAt": "2027-01-15T12:00:00Z"
+      "status": "Ready to Upload",
+      "title": "Nawawala ang ATC! Bohol–Panglao Departure | MSFS 24 | SEAir A320",
+      "publishAt": "2027-01-15T12:00:00Z",
+      "legs": [
+        {
+          "people": [
+            {
+              "name": "97Espi",
+              "callsign": "SGD916",
+              "aircraft": "South East Asian Airlines International A320",
+              "channel": "@97Espi"
+            },
+            {
+              "name": "Andrei",
+              "callsign": "GAP2778",
+              "aircraft": "PAL Express A321",
+              "channel": "@Andreisroadtrip"
+            },
+            {
+              "name": "Chad",
+              "atc": true,
+              "callsign": "RPHI_CTR",
+              "channel": "@xplaygaming3304"
+            },
+            {
+              "name": "Jeg",
+              "atc": true,
+              "callsign": "RPLL_APP",
+              "channel": "@KillCarrier_Gaming"
+            },
+            {
+              "name": "AL",
+              "callsign": "PAL732"
+            }
+          ]
+        }
+      ]
     },
     {
       "number": 5,
       "status": "Scheduled",
-      "title": "Let's Fly Every Juan! Tuguegarao to Manila | MSFS 2024 | Cebu Pacific A320",
+      "title": "Let's Fly Every Juan! Tuguegarao to Manila | MSFS 24 | Cebu Pacific A320",
       "publishAt": "2027-01-22T12:00:00Z"
     },
     {
       "number": 6,
       "status": "Scheduled",
-      "title": "Landing to the Imperial Manila | MSFS 2024 | Philippine Airlines A320",
-      "publishAt": "2027-01-29T09:00:00Z"
-    },
-    {
-      "number": 7,
-      "status": "Scheduled",
-      "title": "Caticlan Sunrise Takeoff | MSFS 2024 | Cebu Pacific A321",
-      "publishAt": "2027-02-05T09:00:00Z"
-    },
-    {
-      "number": 8,
-      "status": "Scheduled",
-      "title": "Manila Departure | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-02-12T12:00:00Z",
+      "title": "Manila Departure | MSFS 24 | Philippine Airlines",
+      "publishAt": "2027-01-29T12:00:00Z",
       "legs": [
         {
           "people": [
@@ -248,10 +290,10 @@
       ]
     },
     {
-      "number": 9,
+      "number": 7,
       "status": "Scheduled",
-      "title": "Mactan-Cebu Arrival | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-02-19T12:00:00Z",
+      "title": "Mactan-Cebu Arrival | MSFS 24 | Philippine Airlines",
+      "publishAt": "2027-02-05T12:00:00Z",
       "legs": [
         {
           "people": [
@@ -282,10 +324,16 @@
       ]
     },
     {
-      "number": 10,
+      "number": 8,
       "status": "Scheduled",
-      "title": "Mactan-Cebu Departure | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-02-26T12:00:00Z",
+      "title": "Landing to the Imperial Manila | MSFS 24 | Philippine Airlines A320",
+      "publishAt": "2027-02-12T09:00:00Z"
+    },
+    {
+      "number": 9,
+      "status": "Scheduled",
+      "title": "Mactan-Cebu Departure | MSFS 24 | Philippine Airlines",
+      "publishAt": "2027-02-19T12:00:00Z",
       "legs": [
         {
           "people": [
@@ -311,10 +359,10 @@
       ]
     },
     {
-      "number": 11,
+      "number": 10,
       "status": "Scheduled",
-      "title": "Manila Arrival | MSFS 2024 | Philippine Airlines",
-      "publishAt": "2027-03-05T12:00:00Z",
+      "title": "Manila Arrival | MSFS 24 | Philippine Airlines",
+      "publishAt": "2027-02-26T12:00:00Z",
       "legs": [
         {
           "people": [
@@ -341,9 +389,15 @@
       ]
     },
     {
+      "number": 11,
+      "status": "Scheduled",
+      "title": "Caticlan Sunrise Takeoff | MSFS 24 | Cebu Pacific A321",
+      "publishAt": "2027-03-05T09:00:00Z"
+    },
+    {
       "number": 12,
       "status": "Scheduled",
-      "title": "Cebu to Hong Kong Part 1 | MSFS 2024 Group Flight",
+      "title": "Cebu to Hong Kong Part 1 | MSFS 24 Group Flight",
       "publishAt": "2027-03-12T12:00:00Z",
       "legs": [
         {
@@ -458,7 +512,7 @@
     {
       "number": 13,
       "status": "Editing",
-      "title": "Cebu to Hong Kong Part 2 | MSFS 2024 Group Flight",
+      "title": "Cebu to Hong Kong Part 2 | MSFS 24 Group Flight",
       "publishAt": "2027-03-26T12:00:00Z",
       "legs": [
         {
@@ -566,55 +620,55 @@
     {
       "number": 14,
       "status": "To Edit",
-      "title": "Manila to Taiwan | MSFS 2024",
+      "title": "Manila to Taiwan | MSFS 24",
       "publishAt": "2027-04-02T12:00:00Z"
     },
     {
       "number": 15,
       "status": "To Edit",
-      "title": "Taiwan to Macau | MSFS 2024",
+      "title": "Taiwan to Macau | MSFS 24",
       "publishAt": "2027-04-09T12:00:00Z"
     },
     {
       "number": 16,
       "status": "To Edit",
-      "title": "NoiBai to Singapore | MSFS 2024",
+      "title": "NoiBai to Singapore | MSFS 24",
       "publishAt": "2027-04-16T12:00:00Z"
     },
     {
       "number": 17,
       "status": "To Edit",
-      "title": "Kathmandu to Paro | MSFS 2024 | Philippine Airlines",
+      "title": "Kathmandu to Paro | MSFS 24 | Philippine Airlines",
       "publishAt": "2027-04-23T12:00:00Z"
     },
     {
       "number": 18,
       "status": "To Edit",
-      "title": "Narita to Naha | MSFS 2024",
+      "title": "Narita to Naha | MSFS 24",
       "publishAt": "2027-04-30T12:00:00Z"
     },
     {
       "number": 19,
       "status": "To Edit",
-      "title": "Naha to Narita | MSFS 2024",
+      "title": "Naha to Narita | MSFS 24",
       "publishAt": "2027-05-07T12:00:00Z"
     },
     {
       "number": 20,
       "status": "To Edit",
-      "title": "Manila to Legazpi | MSFS 2024",
+      "title": "Manila to Legazpi | MSFS 24",
       "publishAt": "2027-05-15T12:00:00Z"
     },
     {
       "number": 21,
       "status": "To Edit",
-      "title": "Legazpi to Manila | MSFS 2024",
+      "title": "Legazpi to Manila | MSFS 24",
       "publishAt": "2027-05-22T12:00:00Z"
     },
     {
       "number": 22,
       "status": "To Edit",
-      "title": "Caticlan to Davao | MSFS 2024 Group Flight",
+      "title": "Caticlan to Davao | MSFS 24 Group Flight",
       "publishAt": "2027-05-29T12:00:00Z"
     }
   ]
