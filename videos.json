@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2027-01-01T08:21:10Z",
+  "updated": "2027-01-01T11:04:45Z",
   "videos": [
     {
       "number": 1,
@@ -195,7 +195,7 @@
     },
     {
       "number": 4,
-      "status": "Ready to Upload",
+      "status": "Scheduled",
       "title": "Nawawala ang ATC! Bohol–Panglao Departure | MSFS 24 | SEAir A320",
       "publishAt": "2027-01-15T12:00:00Z",
       "legs": [
