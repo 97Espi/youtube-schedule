@@ -40,14 +40,15 @@ function person(p) {
   return element('li', '', ...parts.flatMap((part, i) => i ? [' | ', ...part] : part));
 }
 
-// The names in one line; a click shows the pilots and the controllers of each leg.
+// The names in one line; a click shows the pilots, the controllers and the guests of each leg.
 function people(legs) {
   const names = [...new Set(legs.flatMap(l => l.people.map(p => p.name)))];
   const together = names.length > 1 ? `${names.slice(0, -1).join(', ')} & ${names.at(-1)}` : names[0];
   const details = element('details', 'people', element('summary', '', `With ${together}`));
   for (const leg of legs) {
     if (leg.leg) details.append(element('p', 'leg', `Leg ${leg.leg}`));
-    for (const [heading, group] of [['Flying with', leg.people.filter(p => !p.atc)], ['ATC', leg.people.filter(p => p.atc)]])
+    const guests = leg.people.filter(p => p.guest);
+    for (const [heading, group] of [['Flying with', leg.people.filter(p => !p.atc && !p.guest)], ['ATC', leg.people.filter(p => p.atc)], [guests.length === 1 ? 'Guest' : 'Guests', guests]])
       if (group.length) details.append(element('p', 'group', heading), element('ul', '', ...group.map(person)));
   }
   return details;
